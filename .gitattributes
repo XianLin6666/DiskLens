@@ -1,0 +1,4 @@
+sample/** -text
+*.cmd text eol=crlf
+*.cpp text eol=lf
+*.hpp text eol=lf
